@@ -19,7 +19,7 @@ The objective of this project was to:
 
 ## Dataset
 
-* **Records:** 9,994+
+* **Records:** Sample Superstore
 * **Time Period:** 2014–2017
 * **Data Source:** Sample Superstore dataset
 * **Tools:** Excel, Power BI, Power Query
